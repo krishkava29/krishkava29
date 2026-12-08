@@ -4,12 +4,23 @@
 
 # Krish Kava
 
-Software engineer working across application engineering and real-time graphics.
-I build offline-first web applications with real domain logic, and rendering systems that turn code into interactive experiences, procedurally generated audio and full-length video.
+Software engineer working across AI agents, application engineering and real-time graphics.
+I build LLM-driven agents that are cheap and auditable to run, offline-first web applications with real domain logic, and rendering systems that turn code into interactive experiences, procedurally generated audio and full-length video.
 
-**Focus:** client-side data architecture · compliance-grade business logic · Canvas and Web Audio rendering · programmatic video pipelines
+**Focus:** AI agents and LLM cost control · client-side data architecture · compliance-grade business logic · Canvas and Web Audio rendering · programmatic video pipelines
 
-[Engineering](#engineering) · [Graphics & media](#real-time-graphics--media) · [Stack](#stack) · [Open source](#open-source)
+[Levi](#levi-momentum-first-deal-sourcing-for-private-equity) · [Engineering](#engineering) · [Graphics & media](#real-time-graphics--media) · [Stack](#stack) · [Open source](#open-source)
+
+## [Levi](https://github.com/krishkava29/levi): momentum-first deal sourcing for private equity
+
+An AI agent that finds private, founder-owned businesses by their momentum (customer love, social heat, search and ChatGPT visibility, operating velocity) so a fund can reach them before they appear on an EBITDA screen or in a banker's process.
+
+- **Token-frugal pipeline.** Zero-token collectors (websites, socials, job boards, Wayback, Reddit, Hacker News, Wikipedia) run on every company. LLM calls are reserved for the shortlist, return schema-constrained JSON, are cached for 14 days and stop at a hard per-run budget.
+- **Explainable scoring.** An eight-pillar Levi Score with weights set per investment thesis, and Levi Alpha, which boosts companies that institutional buyers don't know yet. Growth trajectory moves fast-growing companies into the size band they'll reach in 24 months.
+- **Honest financials.** Revenue is triangulated from several methods, each reported with a range, a confidence level and its sources.
+- **Runs on an existing subscription.** Drives the logged-in Codex CLI, with OpenAI and Anthropic API keys as alternatives. Pure Python standard library, a CLI for discovery, scoring and memos, and an 18-test suite.
+
+`Python` · `LLM agents` · `Codex CLI` · `SQLite` · `CLI`
 
 ## Engineering
 
