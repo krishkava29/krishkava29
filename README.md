@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-waves.jpg" alt="Layered green waves fading from pale mint to deep forest green" width="100%" />
+  <a href="mailto:krishava10@gmail.com"><img src="./assets/banner-waves.jpg" alt="Email Krish Kava" width="100%" /></a>
 </p>
 
 # Krish Kava
@@ -58,4 +58,4 @@ Contributions to developer tooling:
 
 ## Connect
 
-[GitHub](https://github.com/krishkava29)
+[Email](mailto:krishava10@gmail.com) · [GitHub](https://github.com/krishkava29)
