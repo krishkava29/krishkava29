@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.jpg" alt="Layered green waves fading from pale mint to deep forest green" width="100%" />
+  <img src="./assets/banner-waves.jpg" alt="Layered green waves fading from pale mint to deep forest green" width="100%" />
 </p>
 
 # Krish Kava
