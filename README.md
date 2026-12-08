@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Krish Kava: code that ships web apps, films and live experiences" width="100%" />
+  <img src="./assets/banner.jpg" alt="Layered green waves fading from pale mint to deep forest green" width="100%" />
 </p>
 
 # Krish Kava
