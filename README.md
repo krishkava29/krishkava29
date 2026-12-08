@@ -31,10 +31,10 @@ Rendering systems built for institutional events at Guru Gobind Singh Polytechni
 
 ## Stack
 
-**Languages:** TypeScript, JavaScript, Python, Java
-**Applications:** React, Vite, Tailwind CSS, Progressive Web Apps, IndexedDB
-**Graphics & media:** Canvas 2D, Web Audio API, CSS 3D transforms, ffmpeg
-**Quality & tooling:** Vitest, ESLint, Git, Figma
+- **Languages:** TypeScript, JavaScript, Python, Java
+- **Applications:** React, Vite, Tailwind CSS, Progressive Web Apps, IndexedDB
+- **Graphics & media:** Canvas 2D, Web Audio API, CSS 3D transforms, ffmpeg
+- **Quality & tooling:** Vitest, ESLint, Git, Figma
 
 ## Open source
 
